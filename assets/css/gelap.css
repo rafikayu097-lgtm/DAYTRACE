@@ -1,0 +1,42 @@
+/* TEMA GELAP untuk semua halaman fitur */
+[data-theme="dark"] body {
+    background-color: #202923;
+    color: #edf1ec;
+}
+
+[data-theme="dark"] .kartu-jurnal,
+[data-theme="dark"] .kartu-aktivitas,
+[data-theme="dark"] .kartu-target,
+[data-theme="dark"] .kartu-pencapaian,
+[data-theme="dark"] .form-jurnal,
+[data-theme="dark"] .form-aktivitas,
+[data-theme="dark"] .form-target,
+[data-theme="dark"] .form-pencapaian {
+    background-color: #2b362f;
+}
+
+[data-theme="dark"] .judul-halaman,
+[data-theme="dark"] .judul-jurnal,
+[data-theme="dark"] .judul-aktivitas,
+[data-theme="dark"] .judul-target,
+[data-theme="dark"] .judul-pencapaian,
+[data-theme="dark"] .form-label {
+    color: #edf1ec;
+}
+
+[data-theme="dark"] .deskripsi-halaman,
+[data-theme="dark"] .isi-jurnal,
+[data-theme="dark"] .isi-aktivitas,
+[data-theme="dark"] .isi-target,
+[data-theme="dark"] .isi-pencapaian,
+[data-theme="dark"] .info-aktivitas,
+[data-theme="dark"] .info-target,
+[data-theme="dark"] .tanggal-jurnal,
+[data-theme="dark"] .tanggal-pencapaian {
+    color: #b0b9b0;
+}
+
+[data-theme="dark"] .tanpa-foto {
+    background-color: #35443a;
+    color: #b0b9b0;
+}

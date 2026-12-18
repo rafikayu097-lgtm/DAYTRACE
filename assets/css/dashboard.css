@@ -1,0 +1,434 @@
+:root {
+    --background: #f7f6f0;
+    --card: #ffffff;
+    --sidebar: #344b3d;
+    --sidebar-text: #e9eee8;
+    --primary: #587461;
+    --text: #444;
+    --muted: #858b83;
+    --soft: #e9eee8;
+    --border: #e8e8e1;
+}
+
+[data-theme="dark"] {
+    --background: #202923;
+    --card: #2b362f;
+    --sidebar: #17221b;
+    --sidebar-text: #e9eee8;
+    --primary: #8da994;
+    --text: #edf1ec;
+    --muted: #b0b9b0;
+    --soft: #35443a;
+    --border: #455248;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    transition: 0.2s;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: var(--sidebar);
+    color: white;
+    padding: 25px 18px;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 4px 25px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.logo-sidebar {
+    width: 56px;
+    height: 56px;
+    flex-shrink: 0;
+    padding: 3px;
+    object-fit: contain;
+    background: #f7f6f0;
+    border: 2px solid #aebcaf;
+    border-radius: 50%;
+}
+
+.menu-label {
+    color: #aebcaf;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 15px 12px 10px;
+}
+
+.menu-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 12px;
+    margin-bottom: 5px;
+    border-radius: 9px;
+    color: var(--sidebar-text);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.menu-link:hover,
+.menu-link.active {
+    background: #587461;
+    color: white;
+}
+
+.menu-link i {
+    font-size: 18px;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 15px;
+}
+
+/* KONTEN UTAMA */
+.main-content {
+    margin-left: 250px;
+    padding: 0 35px 30px;
+}
+
+/* TOPBAR */
+.topbar {
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.topbar-button {
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    background: var(--card);
+    color: var(--text);
+    font-size: 18px;
+    position: relative;
+}
+
+.notification-dot {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 9px;
+    height: 9px;
+    background: #dc6b61;
+    border-radius: 50%;
+}
+
+.dropdown-menu {
+    background: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    min-width: 280px;
+    max-width: 330px;
+}
+
+.dropdown-item {
+    color: var(--text);
+    white-space: normal;
+    padding: 12px;
+}
+
+.dropdown-item:hover {
+    background: var(--soft);
+    color: var(--text);
+}
+
+/* DASHBOARD */
+.welcome {
+    border-radius: 18px;
+    padding: 30px;
+    margin-bottom: 30px;
+    background: var(--soft);
+}
+
+.welcome-banner {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 35px;
+    background: #e9eee7;
+}
+
+.welcome-banner::before {
+    content: "";
+    position: absolute;
+    inset: -5px;
+    z-index: -1;
+    background:
+        linear-gradient(rgba(247,246,240,.45), rgba(247,246,240,.60)),
+        url("../img/daytrace-bg1.jpeg") center / cover no-repeat;
+    filter: blur(2px);
+}
+
+.welcome-content {
+    position: relative;
+    z-index: 1;
+}
+
+.welcome h2,
+.section-title {
+    color: var(--text);
+    font-weight: 700;
+}
+
+.welcome p {
+    color: var(--muted);
+}
+
+.welcome-banner h2 {
+    color: #344b3d;
+}
+
+.welcome-banner p {
+    color: #526657;
+}
+
+.section-description {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* KARTU */
+.summary-card,
+.content-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    color: var(--text);
+    height: 100%;
+    transition: 0.2s;
+}
+
+.content-card {
+    overflow: hidden;
+}
+
+.summary-card:hover,
+.content-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(0,0,0,0.06);
+}
+
+.summary-icon {
+    font-size: 25px;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.summary-number {
+    font-weight: bold;
+    color: var(--text);
+    margin-bottom: 0;
+}
+
+.summary-text,
+.content-date {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.content-card h6 {
+    font-weight: bold;
+    color: var(--text);
+}
+
+.content-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* FOTO JURNAL */
+.foto-jurnal-beranda {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* TOMBOL DAN TEKS */
+.btn-sage {
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.btn-sage:hover {
+    background: #405c49;
+    color: white;
+}
+
+.empty-text {
+    color: var(--muted);
+    font-size: 13px;
+    padding: 12px 0;
+}
+
+.footer {
+    color: var(--muted);
+    margin-top: 45px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 75px;
+        padding: 20px 10px;
+    }
+
+    .brand {
+        justify-content: center;
+        padding: 0 0 25px;
+    }
+
+    .brand span {
+        display: none;
+    }
+
+    .logo-sidebar {
+        width: 48px;
+        height: 48px;
+    }
+
+    .menu-label {
+        font-size: 0;
+        margin: 12px 0;
+    }
+
+    .menu-link {
+        justify-content: center;
+        padding: 13px 5px;
+    }
+
+    .menu-link span {
+        display: none;
+    }
+
+    .menu-link i {
+        font-size: 20px;
+    }
+
+    .main-content {
+        margin-left: 75px;
+        padding: 0 15px 25px;
+    }
+
+    .welcome {
+        padding: 22px;
+    }
+}
+/* Banner sambutan saat tema gelap */
+[data-theme="dark"] .welcome-banner {
+    background: #2b362f;
+}
+
+[data-theme="dark"] .welcome-banner::before {
+    background:
+        linear-gradient(rgba(23,34,27,.68), rgba(23,34,27,.80)),
+        url("../img/daytrace-bg1.jpeg") center / cover no-repeat;
+}
+
+[data-theme="dark"] .welcome-banner h2 {
+    color: #edf1ec;
+}
+
+[data-theme="dark"] .welcome-banner p {
+    color: #d0d8d0;
+}
+/* Khusus HP */
+@media (max-width: 576px) {
+    .sidebar {
+        width: 60px;
+        padding: 15px 7px;
+    }
+
+    .logo-sidebar {
+        width: 40px;
+        height: 40px;
+    }
+
+    .main-content {
+        margin-left: 60px;
+        padding: 0 10px 20px;
+    }
+
+    .topbar {
+        height: 60px;
+        margin-bottom: 10px;
+    }
+
+    .welcome,
+    .welcome-banner {
+        padding: 16px;
+        margin-bottom: 18px;
+    }
+
+    .welcome h2 {
+        font-size: 20px;
+    }
+
+    .welcome p,
+    .section-description {
+        font-size: 12px;
+    }
+
+    .section-title {
+        font-size: 17px;
+    }
+
+    .summary-icon,
+    .summary-number {
+        font-size: 20px;
+    }
+
+    .summary-text,
+    .content-card p {
+        font-size: 12px;
+    }
+
+    .foto-jurnal-beranda {
+        height: 130px;
+    }
+
+    .panel {
+        padding: 12px;
+    }
+
+    .baris-grafik {
+        grid-template-columns: 70px 1fr 30px;
+        gap: 8px;
+    }
+}

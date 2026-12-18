@@ -1,0 +1,240 @@
+ body {
+            background-color: #f7f6f0;
+        }
+
+        .judul-halaman {
+            color: #344b3d;
+            font-weight: 700;
+        }
+
+        .deskripsi-halaman {
+            color: #858b83;
+        }
+
+        .kartu-target {
+            border-radius: 15px;
+            background-color: white;
+            transition: 0.2s;
+            width: 100%;
+            min-width: 0;
+        }
+
+        .kartu-target:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08) !important;
+        }
+
+        .judul-target {
+            color: #344b3d;
+            font-weight: 700;
+            overflow-wrap: anywhere;
+        }
+
+        .isi-target {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 67px;
+        }
+
+        .info-target {
+            color: #858b83;
+            font-size: 13px;
+        }
+
+        .status-tercapai {
+            background-color: #dcebdd;
+            color: #416548;
+            text-align: center;
+        }
+
+        .status-proses {
+            background-color: #f9dddd;
+            color: #a34444;
+            text-align: center;
+        }
+
+        .btn-tambah {
+            background-color: #587461;
+            color: white;
+            border: none;
+        }
+
+        .btn-tambah:hover {
+            background-color: #405c49;
+            color: white;
+        }
+
+        .btn-edit {
+            background-color: #e9d9a8;
+            color: #66552b;
+            border: none;
+        }
+
+        .btn-hapus {
+            background-color: #f0d3ce;
+            color: #914d45;
+            border: none;
+        }
+
+        .aksi-kartu {
+            display: flex !important;
+            justify-content: center !important;
+            align-items: center;
+            gap: 8px;
+            width: 100%;
+        }
+
+        .aksi-kartu .btn {
+            min-width: 96px;
+            text-align: center;
+        }
+
+        /* Bagian judul dan checklist */
+        .bagian-judul {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        /* Checklist target */
+        .checklist {
+            width: 27px;
+            height: 27px;
+            min-width: 27px;
+            border: none;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: 0.2s;
+        }
+
+        .checklist-belum {
+            background-color: #dc5555;
+            cursor: pointer;
+        }
+
+        .checklist-tercapai {
+            background-color: #31965c;
+            cursor: default;
+        }
+
+        .checklist-belum:hover {
+            background-color: #bd4141;
+            transform: scale(1.1);
+        }
+
+        .status-target {
+            text-align: center;
+            margin-top: auto;
+            margin-bottom: 15px;
+            min-height: 30px;
+        }
+
+        .container {
+            display: block !important;
+            width: 100% !important;
+            max-width: 1140px !important;
+            min-height: 0 !important;
+            margin-left: auto !important;
+            margin-right: auto !important;
+            text-align: left !important;
+        }
+
+        .row {
+            width: 100% !important;
+            display: flex !important;
+            flex-wrap: wrap !important;
+        }
+
+        .row > [class*="col-"] {
+            flex: 0 0 auto !important;
+        }
+
+        .kartu-target .card-body {
+            text-align: left;
+        }
+
+
+/* TAMPILAN UMUM TARGET */
+
+body {
+    background-color: #f7f6f0;
+}
+
+.container {
+    display: block !important;
+    min-height: 0 !important;
+    width: 100% !important;
+    max-width: 1140px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: left !important;
+}
+
+/* FORM TAMBAH DAN EDIT TARGET */
+
+.form-target {
+    background-color: white;
+    border: none;
+    border-radius: 16px;
+}
+
+.judul-halaman {
+    color: #344b3d;
+    font-weight: 700;
+}
+
+.deskripsi-halaman {
+    color: #858b83;
+}
+
+.form-label {
+    color: #405747;
+    font-weight: 600;
+}
+
+.form-control,
+.form-select {
+    border-radius: 9px;
+    padding: 10px 12px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #829b87;
+    box-shadow: 0 0 0 0.2rem rgba(88, 116, 97, 0.15);
+}
+
+/* TOMBOL */
+
+.btn-simpan {
+    background-color: #587461;
+    color: white;
+    border: none;
+}
+
+.btn-simpan:hover {
+    background-color: #405c49;
+    color: white;
+}
+
+.btn-kembali {
+    background-color: #e3e8e1;
+    color: #4d6252;
+    border: none;
+}
+
+.btn-kembali:hover {
+    background-color: #d5ded3;
+    color: #344b3d;
+}

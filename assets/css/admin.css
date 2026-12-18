@@ -1,0 +1,64 @@
+/* Halaman admin (melengkapi dashboard.css) */
+html {
+    scroll-behavior: smooth;
+}
+
+.panel {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.panel .table {
+    --bs-table-bg: transparent;
+    --bs-table-color: var(--text);
+    font-size: 14px;
+}
+
+.baris-grafik {
+    display: grid;
+    grid-template-columns: 90px 1fr 35px;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+.jalur {
+    height: 14px;
+    background: var(--soft);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.isi-jalur {
+    height: 100%;
+    background: var(--primary);
+    border-radius: 10px;
+}
+
+/* Banner saat tema gelap */
+[data-theme="dark"] .welcome-banner::before {
+    background:
+        linear-gradient(rgba(23,34,27,.68), rgba(23,34,27,.80)),
+        url("../img/daytrace-bg1.jpeg") center / cover no-repeat;
+}
+
+[data-theme="dark"] .welcome-banner h2 {
+    color: #edf1ec;
+}
+
+[data-theme="dark"] .welcome-banner p {
+    color: #d0d8d0;
+}
+/* Posisi gulir saat menu diklik */
+#statistik,
+#pengguna {
+    scroll-margin-top: 32vh;
+}
+
+/* Ruang tambahan di bawah data pengguna */
+.main-content {
+    padding-bottom: 40vh;
+}

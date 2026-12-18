@@ -1,0 +1,173 @@
+ body {
+            background-color: #f7f6f0;
+        }
+
+        .container {
+            display: block !important;
+            width: 100% !important;
+            max-width: 1140px !important;
+            min-height: 0 !important;
+            margin-left: auto !important;
+            margin-right: auto !important;
+            text-align: left !important;
+        }
+
+        .row {
+            width: 100% !important;
+            display: flex !important;
+            flex-wrap: wrap !important;
+        }
+
+        .judul-halaman {
+            color: #344b3d;
+            font-weight: 700;
+        }
+
+        .deskripsi-halaman {
+            color: #858b83;
+        }
+
+        .kartu-pencapaian {
+            border-radius: 15px;
+            background-color: white;
+            transition: 0.2s;
+        }
+
+        .kartu-pencapaian:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08) !important;
+        }
+
+        .judul-pencapaian {
+            color: #344b3d;
+            font-weight: 700;
+            min-height: 30px;
+        }
+
+        .isi-pencapaian {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 67px;
+        }
+
+        .tanggal-pencapaian {
+            color: #92978f;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        .btn-tambah {
+            background-color: #587461;
+            color: white;
+            border: none;
+        }
+
+        .btn-tambah:hover {
+            background-color: #405c49;
+            color: white;
+        }
+
+        .btn-edit {
+            background-color: #e9d9a8;
+            color: #66552b;
+            border: none;
+        }
+
+        .btn-hapus {
+            background-color: #f0d3ce;
+            color: #914d45;
+            border: none;
+        }
+
+        .aksi-kartu {
+            display: flex !important;
+            justify-content: center !important;
+            align-items: center;
+            gap: 8px;
+            width: 100%;
+            margin-top: auto;
+            padding-top: 15px;
+        }
+
+        .aksi-kartu .btn {
+            min-width: 96px;
+            text-align: center;
+        }
+
+/* TAMPILAN UMUM PENCAPAIAN */
+
+body {
+    background-color: #f7f6f0;
+}
+
+.container {
+    display: block !important;
+    min-height: 0 !important;
+    width: 100% !important;
+    max-width: 1140px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: left !important;
+}
+
+/* FORM TAMBAH DAN EDIT PENCAPAIAN */
+
+.form-pencapaian {
+    background-color: white;
+    border: none;
+    border-radius: 16px;
+}
+
+.judul-halaman {
+    color: #344b3d;
+    font-weight: 700;
+}
+
+.deskripsi-halaman {
+    color: #858b83;
+}
+
+.form-label {
+    color: #405747;
+    font-weight: 600;
+}
+
+.form-control {
+    border-radius: 9px;
+    padding: 10px 12px;
+}
+
+.form-control:focus {
+    border-color: #829b87;
+    box-shadow: 0 0 0 0.2rem rgba(88, 116, 97, 0.15);
+}
+
+/* TOMBOL */
+
+.btn-simpan {
+    background-color: #587461;
+    color: white;
+    border: none;
+}
+
+.btn-simpan:hover {
+    background-color: #405c49;
+    color: white;
+}
+
+.btn-kembali {
+    background-color: #e3e8e1;
+    color: #4d6252;
+    border: none;
+}
+
+.btn-kembali:hover {
+    background-color: #d5ded3;
+    color: #344b3d;
+}
